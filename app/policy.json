@@ -1,0 +1,12 @@
+{
+  "_comment": "教材用の架空の検証方針。発行元の鍵は起動時に作り、公開鍵は DER のバイト列のまま検証に使う。連携先の旧システムが HS256 を使っていた名残で、同じ鍵に HS256 も許している。",
+  "accepted_algorithms": ["RS256", "RS384", "RS512", "HS256", "HS384", "HS512"],
+  "default_kid": "issuer-2026",
+  "keys": [
+    {
+      "kid": "issuer-2026",
+      "material": "generated:issuer-public-der",
+      "algorithms": ["RS256", "HS256"]
+    }
+  ]
+}

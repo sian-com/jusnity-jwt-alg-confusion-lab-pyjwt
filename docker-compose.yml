@@ -1,4 +1,4 @@
-name: jusnity-jwt-alg-confusion-lab
+name: jusnity-jwt-alg-confusion-lab-main
 
 services:
   api:
